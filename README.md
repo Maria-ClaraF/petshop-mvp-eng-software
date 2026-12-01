@@ -42,8 +42,9 @@ petshop-mvp/
                     │
                     └── ui/
                         └── PetShopFrame.java
----
 ```
+---
+
 ## 3. COMO COMPILAR E EXECUTAR
 
 **Pré-requisito:** Java JDK 11 ou superior instalado.
