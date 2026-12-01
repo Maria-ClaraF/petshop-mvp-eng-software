@@ -42,7 +42,6 @@ petshop-mvp/
                     │
                     └── ui/
                         └── PetShopFrame.java
-
 ---
 
 ## 3. COMO COMPILAR E EXECUTAR
