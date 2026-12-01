@@ -14,7 +14,7 @@
 - **Gerenciamento de Agendamentos:** Criação de agendamentos com verificação de disponibilidade de horário e vínculo cliente-animal (HU08), consulta com filtro por data (HU09), alteração de data/horário/serviço (HU10), cancelamento com liberação do horário (HU11) e consulta dedicada para o profissional (HU12).
 
 ---
-
+```
 ## 2. HIERARQUIA DE PACOTES E ARQUIVOS
 
 petshop-mvp/
@@ -43,7 +43,7 @@ petshop-mvp/
                     └── ui/
                         └── PetShopFrame.java
 ---
-
+```
 ## 3. COMO COMPILAR E EXECUTAR
 
 **Pré-requisito:** Java JDK 11 ou superior instalado.
